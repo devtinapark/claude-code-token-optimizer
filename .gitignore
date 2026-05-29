@@ -1,0 +1,18 @@
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Package Manager Caches & Local Logs
+node_modules/
+.pnpm-store/
+.yarn/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local Overrides (Never push local AI state)
+CLAUDE.local.md
+.claude/memory/
